@@ -1,0 +1,13 @@
+<%- include("partials/header") %>
+
+<h2>Quotes</h2>
+
+<% quotes.forEach(q => { %>
+  <p>
+    <a href="/quote/edit?quoteId=<%= q.quoteId %>">Edit</a>
+    <a href="/quote/delete?quoteId=<%= q.quoteId %>">Delete</a>
+    "<%= q.quote %>" — <%= q.firstName %> <%= q.lastName %>
+  </p>
+<% }) %>
+
+<%- include("partials/footer") %>

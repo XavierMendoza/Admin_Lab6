@@ -1,0 +1,25 @@
+<%- include("partials/header") %>
+
+<h2>Add New Author</h2>
+
+<% if (typeof message !== "undefined") { %>
+  <p><%= message %></p>
+<% } %>
+
+<form method="POST">
+  <input name="fName" placeholder="First Name" required>
+  <input name="lName" placeholder="Last Name" required>
+  <input type="date" name="dob">
+  <input type="date" name="dod">
+  <select name="sex">
+    <option value="M">Male</option>
+    <option value="F">Female</option>
+  </select>
+  <input name="profession" placeholder="Profession">
+  <input name="country" placeholder="Country">
+  <input name="portrait" placeholder="Portrait URL">
+  <textarea name="biography" placeholder="Biography"></textarea>
+  <button>Add Author</button>
+</form>
+
+<%- include("partials/footer") %>

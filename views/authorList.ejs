@@ -1,0 +1,13 @@
+<%- include("partials/header") %>
+
+<h2>Authors</h2>
+
+<% authors.forEach(a => { %>
+  <p>
+    <a href="/author/edit?authorId=<%= a.authorId %>">Edit</a>
+    <a href="/author/delete?authorId=<%= a.authorId %>">Delete</a>
+    <%= a.firstName %> <%= a.lastName %>
+  </p>
+<% }) %>
+
+<%- include("partials/footer") %>

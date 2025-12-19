@@ -1,0 +1,26 @@
+<%- include("partials/header") %>
+
+<h2>Add Quote</h2>
+
+<form method="POST">
+  <textarea name="quote" required></textarea>
+
+  <select name="authorId">
+    <% authors.forEach(a => { %>
+      <option value="<%= a.authorId %>">
+        <%= a.firstName %> <%= a.lastName %>
+      </option>
+    <% }) %>
+  </select>
+
+  <select name="category">
+    <% categories.forEach(c => { %>
+      <option value="<%= c.category %>"><%= c.category %></option>
+    <% }) %>
+  </select>
+
+  <input type="number" name="likes" value="0">
+  <button>Add Quote</button>
+</form>
+
+<%- include("partials/footer") %>

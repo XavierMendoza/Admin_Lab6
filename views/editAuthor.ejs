@@ -1,0 +1,24 @@
+<%- include("partials/header") %>
+
+<h2>Edit Author</h2>
+
+<form method="POST">
+  <input type="hidden" name="authorId" value="<%= authorInfo[0].authorId %>">
+
+  <input name="fName" value="<%= authorInfo[0].firstName %>">
+  <input name="lName" value="<%= authorInfo[0].lastName %>">
+  <input type="date" name="dob" value="<%= authorInfo[0].dobISO %>">
+  <input type="date" name="dod" value="<%= authorInfo[0].dodISO %>">
+
+  <input type="radio" name="sex" value="M" <%= authorInfo[0].sex==="M"?"checked":"" %>> Male
+  <input type="radio" name="sex" value="F" <%= authorInfo[0].sex==="F"?"checked":"" %>> Female
+
+  <input name="profession" value="<%= authorInfo[0].profession %>">
+  <input name="country" value="<%= authorInfo[0].country %>">
+  <input name="portrait" value="<%= authorInfo[0].portrait %>">
+  <textarea name="biography"><%= authorInfo[0].biography %></textarea>
+
+  <button>Update Author</button>
+</form>
+
+<%- include("partials/footer") %>
